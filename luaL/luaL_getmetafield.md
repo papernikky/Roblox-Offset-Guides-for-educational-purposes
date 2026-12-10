@@ -1,6 +1,6 @@
 # luaL_getmetafield
 
-search for string `cannot change a protected metatable`, first xref decompile:
+search for the string `cannot change a protected metatable`, go to the first xref, decompile ( press f5 if using ida ):
 
 ```c
   if ( (unsigned int)sub_2701A50((__int64)a1, a2: 1, a3: (__int64)&qword_6E26E40, a4) != 0 ) // <-- sub_2701A50 is the offset
@@ -13,6 +13,6 @@ so the offset is sub_2701A50
 
 <summary><b>verify</b></summary>
 
-called with 3 args, if returned thing is incorrect errors with cannot change a protected metatable yeah uhh thats all 
+called with 3 arguments, if the returned thing is incorrect,  it errors with `cannot change a protected metatable`.
   
 </details>
